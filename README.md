@@ -24,3 +24,12 @@
 | **Microcontroller / Compute** | Raspberry Pi / ESP32 |
 | **Sensors** | Thermal / Flame Sensors, Environmental Sensors |
 | **Communication** | Wi-Fi / MQTT Telemetry Protocols |
+
+----
+## 🛠 System Architecture
+
+```mermaid
+graph TD;
+    Sensors[Thermal & Flame Sensors] -->|Telemetry Data| RaspberryPi[Raspberry Pi / ESP32];
+    RaspberryPi -->|Flight Decisions| FlightController[Drone Flight Controller];
+    RaspberryPi -->|MQTT Alerts| Cloud[Alert & Notification Server];
