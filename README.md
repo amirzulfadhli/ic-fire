@@ -32,7 +32,5 @@ I.C.FIRE is an automated aerial monitoring and early hazard detection system. Bu
 
 ##  Running the Project
 
-### Prerequisites
-- Python 3.9+ installed
-- MQTT Broker (e.g., Mosquitto) configured
+
 
